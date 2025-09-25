@@ -1,16 +1,12 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace ConsoleBasedProject
 {
     internal class Nilai
     {
-        public Nilai()
+        public static void Main(string[] args)
         {
-            Console.WriteLine("masukan nilai siswa");
+            Console.WriteLine("Masukan nilai siswa:");
             int nilai = Convert.ToInt32(Console.ReadLine());
             string predikat;
 
@@ -21,9 +17,10 @@ namespace ConsoleBasedProject
             else if (nilai > 50)
                 predikat = "C";
             else
-                predikat = "semangat belajarnya";
+                predikat = "Semangat belajarnya";
 
-            Console.WriteLine(predikat);
+            Console.WriteLine("Predikat: " + predikat);
+            Console.ReadKey();
         }
     }
 }

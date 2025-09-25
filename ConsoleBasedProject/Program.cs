@@ -12,6 +12,7 @@ namespace ConsoleBasedProject
         {
             Console.WriteLine("Hello World");
             Console.WriteLine("Hello");
+            Console.ReadKey();
         }
     }
 }

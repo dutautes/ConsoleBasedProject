@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>ConsoleBasedProject.LoopingForeach</StartupObject>
+    <StartupObject>ConsoleBasedProject.AbsensiSiswa</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,6 +46,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AbsensiSiswa.cs" />
+    <Compile Include="NilaiSiswaKategori.cs" />
     <Compile Include="LoopingDoWhile.cs" />
     <Compile Include="LoopingFor.cs" />
     <Compile Include="LoopingForeach.cs" />
